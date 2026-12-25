@@ -31,7 +31,7 @@ The MT3608 holds its feedback pin at 0.6 V, so the output is set by the resistor
 Set the switch **before** connecting a load.
 
 ## Schematic
-![Schematic](Schematic/Schematic.png)
+![Schematic](Schematic/schematic.png)
 
 [Schematic as PDF](Schematic/LiPo%20charger%20with%20boost%20circuit.pdf)
 
